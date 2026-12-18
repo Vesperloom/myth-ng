@@ -4,9 +4,14 @@
 
 <h1 align="center">Myth NG</h1>
 
-<p align="center">کلاینت VPN اندروید سریع و سبک — مثل Happ و v2rayNG، با رابط شیشه‌ای مات (Liquid Matte)، فونت وزیرمتن، فارسی راست‌چین و تم تیره/روشن.</p>
+<p align="center">کلاینت VPN سریع و سبک برای اندروید، ویندوز، مک و لینوکس — مثل Happ و v2rayNG، با تم آبی روشن مینیمال و فلت، بدون گرادینت، فونت وزیرمتن و فارسی راست‌چین.</p>
 
-<p align="center">A fast, light Android VPN client — like Happ / v2rayNG — with a liquid-matte frosted-glass UI, Vazirmatn font, Persian RTL and dark/light themes.</p>
+<p align="center">A fast, light VPN client for Android, Windows, macOS and Linux — like Happ / v2rayNG — with a flat minimal light-blue UI, no gradients, Vazirmatn font and Persian RTL.</p>
+
+
+<p align="center"><b>یه استار به ما نمیرسه؟ ⭐</b></p>
+<p align="center">اگه Myth NG به کارت اومد، با یه استار حمایتمون کن.</p>
+<p align="center">کانال تلگرام: <a href="https://t.me/logic_sec">https://t.me/logic_sec</a></p>
 
 ## تصاویر برنامه / Screenshots
 
@@ -30,15 +35,15 @@
 - ویرایش نام/لینک، تکثیر، کپی، نمایش QR، اشتراک‌گذاری، حذف
 - تنظیمات: تم تیره/روشن، فارسی/English، مسیریابی Global یا Bypass LAN، DNS دلخواه، Allow Insecure
 - هسته واقعی **Xray** از طریق AndroidLibXrayLite (libv2ray) و تونل واقعی `VpnService` — بدون شبیه‌سازی
-- حجم APK حدود ۲۵ مگابایت (arm64-v8a + armeabi-v7a)، اندروید ۸ به بالا
+- حجم APK حدود ۵۰ مگابایت (arm64-v8a + armeabi-v7a + x86 + x86_64 — سازگار با همه دستگاه‌ها)، اندروید ۸ به بالا
 
 ## نصب / Install
 
-فایل `MythNG-v1.0.0.apk` را از بخش Releases دانلود و نصب کنید.
+فایل `MythNG-v1.0.1.apk` را از بخش Releases دانلود و نصب کنید.
 
-Download `MythNG-v1.0.0.apk` from Releases and install it.
+Download `MythNG-v1.0.1.apk` from Releases and install it.
 
-SHA-256 (v1.0.0): `629ba2ef8e72bff278b5c1af12a7741a84952c974c6d256bf1ed24b81b2c007c`
+SHA-256 (v1.0.1): `0690518cf8f87019dd80ae41c500e79bf6cc7bce815e114120a022d1bd58c97f`
 
 ## ساخت / Build
 
