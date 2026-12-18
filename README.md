@@ -1,10 +1,25 @@
-# Myth NG
+<p align="center">
+  <img src="icon-512.png" width="180" alt="Myth NG icon">
+</p>
 
-کلاینت VPN اندروید سریع و سبک — مثل Happ و v2rayNG، با رابط شیشه‌ای مات (Liquid Matte)، فونت وزیرمتن، فارسی راست‌چین و تم تیره/روشن.
+<h1 align="center">Myth NG</h1>
 
-A fast, light Android VPN client — like Happ / v2rayNG — with a liquid-matte frosted-glass UI, Vazirmatn font, Persian RTL and dark/light themes.
+<p align="center">کلاینت VPN اندروید سریع و سبک — مثل Happ و v2rayNG، با رابط شیشه‌ای مات (Liquid Matte)، فونت وزیرمتن، فارسی راست‌چین و تم تیره/روشن.</p>
 
-![icon](icon-512.png)
+<p align="center">A fast, light Android VPN client — like Happ / v2rayNG — with a liquid-matte frosted-glass UI, Vazirmatn font, Persian RTL and dark/light themes.</p>
+
+## تصاویر برنامه / Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/01-home-dark.png" width="260" alt="Home dark">
+  <img src="docs/screenshots/02-home-light.png" width="260" alt="Home light">
+  <img src="docs/screenshots/03-config-list.png" width="260" alt="Config list">
+</p>
+<p align="center">
+  <img src="docs/screenshots/04-import.png" width="260" alt="Import">
+  <img src="docs/screenshots/05-subscription.png" width="260" alt="Subscription">
+  <img src="docs/screenshots/06-settings.png" width="260" alt="Settings">
+</p>
 
 ## امکانات / Features
 
