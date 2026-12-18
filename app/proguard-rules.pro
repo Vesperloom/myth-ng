@@ -1,0 +1,5 @@
+-keep class libv2ray.** { *; }
+-keep class go.** { *; }
+-keep class app.mythng.** { *; }
+-dontwarn libv2ray.**
+-dontwarn go.**
